@@ -9,6 +9,7 @@ Computer Science and Data Science student at the University of Toronto, looking 
 
 ### Selected work
 
+- **[Review Is Not Truth](https://zekunsong.com/paper/)**: my sole-author paper on how many errors get through when one AI model checks another. Accepted to the AAAI-27 Workshop on Effective and Efficient Evaluation for AI Scientists.
 - **[Catalog Gatekeeper](https://github.com/UTSGJohnsonSong/catalog-gatekeeper)**: an agent proposes fixes to a simulated Shopify-style catalog, and deterministic checks plus a person decide what gets written back. [Overview](https://utsgjohnsonsong.github.io/catalog-gatekeeper/)
 - **[Cleave](https://zekunsong.com/#work/cleave)**: our team's real-time voice assistant, a Boson AI hackathon finalist. [Demo video](https://zekunsong.com/assets/cleave-demo.mp4)
 - **[CardioTrace](https://github.com/UTSGJohnsonSong/cardiotrace)**: a reproducible study of cardiovascular death risk on U.S. health survey data. [Report](https://utsgjohnsonsong.github.io/cardiotrace/)
